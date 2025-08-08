@@ -1,0 +1,118 @@
+{
+  "recipes": [
+    {
+      "id": "4d6d746b-6f03-4f88-8f08-441e5b2b99f1",
+      "name": "Овсянка с бананом",
+      "ingredients": [
+        "овсянка",
+        "молоко",
+        "банан"
+      ],
+      "date": "2025-04-04T04:44:44Z",
+      "category": "breakfast",
+      "comment": "Добавить немного корицы",
+      "userId": "6c694a6f-8115-4aa6-8e4f-3dc62168314e"
+    },
+    {
+      "id": "51f3cf46-6246-4d14-8b65-628255d1e26d",
+      "name": "Курица с рисом",
+      "ingredients": [
+        "куриная грудка",
+        "рис",
+        "специи"
+      ],
+      "date": "1984-01-01T00:00:00Z",
+      "category": "lunch",
+      "comment": "Готовить на пару",
+      "userId": "6c694a6f-8115-4aa6-8e4f-3dc62168314e"
+    },
+    {
+      "id": "a8e77cfc-9441-4e30-9010-8e2c8f00ec56",
+      "name": "Бутерброд с колбасой",
+      "ingredients": [
+        "хлеб",
+        "масло",
+        "колбаса"
+      ],
+      "date": "2025-04-04T04:44:44Z",
+      "category": "snack",
+      "comment": "",
+      "userId": "51ac49cb-c3a1-4cca-8b15-f9f5c85d69e9"
+    },
+    {
+      "id": "b7f6d802-6c4f-4d02-8888-919f7edc12f0",
+      "name": "Борщ классический",
+      "ingredients": [
+        "свекла",
+        "картошка",
+        "мясо",
+        "капуста",
+        "лук",
+        "морковь"
+      ],
+      "date": "2025-04-04T00:00:00Z",
+      "category": "dinner",
+      "comment": "Подавать со сметаной",
+      "userId": "51ac49cb-c3a1-4cca-8b15-f9f5c85d69e9"
+    },
+    {
+      "id": "74d12345-bcfe-41aa-a731-e913e159d6a7",
+      "name": "Стейк с картофелем",
+      "ingredients": [
+        "говядина",
+        "картофель",
+        "розмарин",
+        "чеснок"
+      ],
+      "date": "2025-08-06T13:30:00Z",
+      "category": "dinner",
+      "comment": "Картофель предварительно отварить",
+      "userId": "6e32be15-2974-457c-a3a3-72c6b1c0fbd7"
+    },
+    {
+      "id": "d777b5d2-f93a-403c-a4df-87bfe2ec8b67",
+      "name": "Салат Цезарь",
+      "ingredients": [
+        "курица",
+        "листья салата",
+        "сухарики",
+        "пармезан",
+        "соус"
+      ],
+      "date": "2025-08-05T11:00:00Z",
+      "category": "lunch",
+      "comment": "Добавить лимонный сок",
+      "userId": "f3b8d9a7-bc41-4db8-81ed-b104d01ee07a"
+    },
+    {
+      "name": "Терияки с курицей",
+      "ingredients": [
+        "Рис",
+        "Курица",
+        "соус терияки"
+      ],
+      "category": "breakfast",
+      "comment": "",
+      "date": "2025-08-08T22:11:28.578Z",
+      "userId": 3,
+      "id": "MI3I7AS"
+    }
+  ],
+  "users": [
+    {
+      "email": "Ignat@idinahui.com",
+      "password": "$2a$10$fJPKfswRZg.BhzrAZQZiHuMvw9fLD.RcitOawl/clH2vOYHP.l6MK",
+      "id": 1
+    },
+    {
+      "email": "Ignat@gmail.com",
+      "password": "$2a$10$W.URFPuJkPj9c3IgxqJZLeqxFwhOd1uy31NAgbQHW5kJqBGwoZntq",
+      "id": 2
+    },
+    {
+      "email": "Stas@gmail.com",
+      "password": "$2a$10$MX0PXOa8GCXLqT5ZcVEaHuJaRcfvgcxifSkEiqAL2v8HP1HSZOcPK",
+      "id": 3
+    }
+  ]
+}
