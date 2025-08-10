@@ -12,6 +12,11 @@
 - **json-server-auth**
 - **Vite**
 
+## Вход
+
+- **Логин: Stas@gmail.com**
+- **Пароль: Stas1234**
+
 ## Установка
 
 ```sh
